@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Mystery+Quest&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+background-color: rgb(44, 70, 45);    
+}
+
+.heading {
+text-align: center;
+font-size: 2rem;
+font-family: "Mystery Quest", system-ui;
+}
+
+.main {
+    width: 600px;
+    height: 600px;
+    border: 1px solid black;
+    margin: 2rem auto;
+}
+
+.main > div {
+    width: 200px;
+    height: 200px;
+    border: 1px solid
+}
+
+.footer {
+    text-align: center;
+}
